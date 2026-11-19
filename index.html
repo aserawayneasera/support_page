@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subtitle Study | Support and privacy</title>
+  <style>
+    :root { color-scheme: light; font: 1rem/1.62 system-ui, sans-serif; color: #172925; background: #f8f8f1; }
+    body { margin: 0; }
+    main { max-width: 42rem; padding: 2.6rem 1.3rem 4rem; margin: auto; }
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { margin-top: 0; }
+    section { margin-top: 2.2rem; }
+    a { color: #175346; text-underline-offset: .15em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Subtitle Study</h1>
+    <section id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Support</h2>
+      <p>Select Subtitle Study in your browser toolbar. Press play to try the included example, or select a local video and its Japanese .srt or .vtt file.</p>
+      <p>Hover over or tap a word in the study line for a reading and definition. Open Context for the full line, romaji, and parts of speech. Start with an H.264 MP4 for the broadest browser support.</p>
+      <p>For support, email <a href="mailto:asera.wa@gmail.com">asera.wa@gmail.com</a>. Include your device, browser version, and a brief description.</p>
+    </section>
+    <section id="privacy" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy policy</h2>
+      <p>This policy covers Subtitle Study v0.11.0 for Chrome and Safari.</p>
+      <h3>On-device processing</h3>
+      <p>Subtitle Study opens the video and subtitle files you select in its player. Files, file names, playback, current subtitle text, and Japanese sentence analysis stay on your device. The browser holds the opened media for the current player session. Display and lookup settings are saved in local extension storage.</p>
+      <h3>Optional online lookup translations</h3>
+      <p>Online translation starts off. To enable it, supply your own Cloud Translation API key, choose Enable translations, and grant the connection permission. To check the key, the extension sends a sample dictionary word to Google. When an included dictionary definition, usage note, or example needs a translation, the extension sends the relevant bundled text and the source and target languages to Google Cloud Translation. The extension sends your API key directly to Google for authentication. Google processes the request under its <a href="https://cloud.google.com/translate/data-usage">Cloud Translation data terms</a>, and usage is billed through your Google Cloud project.</p>
+      <h3>Retention and removal</h3>
+      <p>Subtitle Study keeps the translation key in your browser’s local extension storage while online translation is enabled. Translated results are cached in browser memory. In Study settings, open Online translations and select Disable and remove key to clear the saved key and translation cache and withdraw access. To delete the extension’s other saved settings, remove Subtitle Study through your browser’s extension manager.</p>
+      <h3>Links and support</h3>
+      <p>Subtitle Study works without a Subtitle Study account and has no advertising or analytics. The developer receives the details you choose to send to support. External links open only when selected. The destination’s privacy policy applies.</p>
+      <p>Subtitle Study’s use of information received from Google APIs follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy and its Limited Use requirements</a>.</p>
+    </section>
+    <section id="credits" aria-labelledby="credits-title">
+      <h2 id="credits-title">Credits</h2>
+      <p>The adapted dictionary and kanji data draw on <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> and <a href="https://www.edrdg.org/edrdg/licence.html">JMdict and KANJIDIC2 from the Electronic Dictionary Research and Development Group</a>. The adapted data uses the <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 license</a>. Example sentences draw on <a href="https://tatoeba.org/">Tatoeba</a> and link to their credited sources.</p>
+      <p>Japanese sentence analysis uses <a href="https://github.com/takuyaa/kuromoji.js">Kuromoji.js</a> with MeCab IPADIC. Optional lookup translations are powered by <a href="https://cloud.google.com/translate">Google Translate</a>. Full licenses and attribution are available under Dictionary sources and licenses in Study settings.</p>
+    </section>
+  </main>
+</body>
+</html>
